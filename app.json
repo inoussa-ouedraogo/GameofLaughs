@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Whatever, Laugh",
+    "slug": "whatever-laugh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.intellect.whateverlaugh"
+    },
+    "android": {
+      "package": "com.intellect.whateverlaugh",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}

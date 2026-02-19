@@ -1,0 +1,37 @@
+{
+  "templates": [
+    {
+      "id": "sunny",
+      "name": "Sunny Giggle",
+      "audioFile": "sunny/happy_1.mp3",
+      "features": {
+        "avgEnergy": 0.3323,
+        "energyVariance": 0.9501,
+        "laughBurstRate": 0.2343,
+        "avgPitch": 0.8077
+      }
+    },
+    {
+      "id": "cackle",
+      "name": "Cackle",
+      "audioFile": "cackle/chaos_2.mp3",
+      "features": {
+        "avgEnergy": 0.358,
+        "energyVariance": 0.9092,
+        "laughBurstRate": 0.2155,
+        "avgPitch": 0.6715
+      }
+    },
+    {
+      "id": "breathy",
+      "name": "Breathy Snicker",
+      "audioFile": "breathy/calm_1.mp3",
+      "features": {
+        "avgEnergy": 0.2568,
+        "energyVariance": 0.9327,
+        "laughBurstRate": 0.2315,
+        "avgPitch": 0.7711
+      }
+    }
+  ]
+}
